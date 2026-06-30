@@ -1,0 +1,74 @@
+{
+  "last_node_id": 2,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "PathGeneratorNode",
+      "pos": [
+        300,
+        200
+      ],
+      "size": [
+        350,
+        300
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "outputs": [
+        {
+          "name": "path",
+          "type": "STRING",
+          "links": [
+            1
+          ],
+          "slot_index": 0
+        }
+      ],
+      "widgets_values": [
+        "",
+        "[{\"name\": \"project\", \"type\": \"folder\", \"value\": \"my_project\"}, {\"name\": \"shot\", \"type\": \"folder\", \"value\": \"sh010\"}, {\"name\": \"version\", \"type\": \"prefix\", \"value\": \"v01\"}, {\"name\": \"pass\", \"type\": \"suffix\", \"value\": \"beauty\"}]",
+        "_",
+        false,
+        false
+      ]
+    },
+    {
+      "id": 2,
+      "type": "ShowText|pysssss",
+      "pos": [
+        700,
+        200
+      ],
+      "size": [
+        300,
+        150
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 1
+        }
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

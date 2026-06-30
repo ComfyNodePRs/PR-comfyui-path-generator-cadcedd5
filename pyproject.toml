@@ -1,0 +1,16 @@
+[project]
+name = "path-generator"
+description = "Configurable output path generator with dynamic segments and live preview for ComfyUI."
+version = "0.3.3"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/alexmunteanu/comfyui-path-generator"
+
+[tool.comfy]
+PublisherId = "alexmunteanu"
+DisplayName = "Path Generator"
+Icon = "https://raw.githubusercontent.com/alexmunteanu/comfyui-path-generator/main/icon.png"
+Banner = "https://raw.githubusercontent.com/alexmunteanu/comfyui-path-generator/main/banner.png"
